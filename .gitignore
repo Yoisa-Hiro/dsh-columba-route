@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tgz
+*.log
+python-out.json
+python-err.txt
+.DS_Store

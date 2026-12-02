@@ -1,0 +1,14 @@
+# ============================================================================
+# dsh-columba-route —— DSH bundle patch（插件自带的挂载声明）
+# ============================================================================
+# 标准 DSH 插件：包自己声明要往 profile 的配置树里插什么。
+# 装好之后只要 profile 的 `dsh.profile.bundles` 列出本包名即生效：
+#
+#   dsh plugin --profile web add link:<本目录>
+#
+# entry id 与 index.js 的 `export const name` 保持一致（这里是 columba-route）。
+# ============================================================================
+
+- insert:
+    - id: columba-route
+      name: dsh-columba-route
