@@ -1,49 +1,57 @@
 {
-  "name": "dsh-columba-route",
-  "version": "0.2.0",
-  "description": "DSH 右侧边栏插件：科伦巴商会跑商面板（金线行情 Top3 + 往返利润 Top3）",
-  "keywords": [
-    "dsh",
-    "dsh-plugin",
-    "deepseek-harness",
-    "resonance",
-    "columba",
-    "trade"
-  ],
-  "license": "MIT",
-  "type": "module",
-  "main": "index.js",
-  "exports": {
-    ".": "./index.js",
-    "./client": "./client.js",
-    "./package.json": "./package.json"
-  },
-  "files": [
-    "index.js",
-    "client.js",
-    "cordis.patch.yml",
-    "README.md",
-    "icon.svg"
-  ],
-  "engines": {
-    "dsh": ">=0.2.1-rc.2",
-    "node": ">=22"
-  },
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    },
-    "client": {
-      "platform": "web",
-      "immediately": true,
-      "inject": [
-        "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-ui-sidebar-right"
-      ]
-    }
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org/"
-  }
+    "name":  "dsh-columba-route",
+    "version":  "0.2.0",
+    "description":  "DSH 右侧边栏插件：科伦巴商会跑商面板（金线行情 Top3 + 往返利润 Top3）",
+    "keywords":  [
+                     "dsh",
+                     "dsh-plugin",
+                     "deepseek-harness",
+                     "resonance",
+                     "columba",
+                     "trade"
+                 ],
+    "type":  "module",
+    "main":  "index.js",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "README.md",
+                  "icon.svg"
+              ],
+    "engines":  {
+                    "dsh":  "\u003e=0.2.1-rc.2",
+                    "node":  "\u003e=22"
+                },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-runtime",
+                                              "@deepseek-ai/dsh-client-ui-sidebar-right"
+                                          ]
+                           }
+            },
+    "publishConfig":  {
+                          "access":  "public",
+                          "registry":  "https://registry.npmjs.org/"
+                      },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/Yoisa-Hiro/dsh-columba-route.git"
+                   },
+    "homepage":  "https://github.com/Yoisa-Hiro/dsh-columba-route#readme",
+    "bugs":  {
+                 "url":  "https://github.com/Yoisa-Hiro/dsh-columba-route/issues"
+             },
+    "license":  "MIT"
 }

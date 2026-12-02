@@ -38,19 +38,24 @@ DSH 插件：**科伦巴商会 · 跑商面板**。
 
 ## 安装
 
-### 方式一：DSH 界面（推荐）
+### 方式一：从 GitHub 安装（分享给别人就用这个）
 
-1. 打开 DSH 的「插件」页 → 「安装第三方插件」
-2. 在「本地目录」里填本目录：
-   `C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\columba_sidebar_plugin`
+1. DSH →「插件」页 →「安装第三方插件」
+2. 填仓库地址：`https://github.com/Yoisa-Hiro/dsh-columba-route`
 3. 安装完成后**重启 DSH**
-4. 在右侧边栏的添加按钮 / 引导页里点「跑商」
+4. 左侧导航出现第三个图标「**跑商**」，点开就是面板
 
 ### 方式二：压缩包
 
-1. 用 `dist\dsh-columba-route-0.1.0.tgz`
+1. 到 [Releases](https://github.com/Yoisa-Hiro/dsh-columba-route/releases) 下载 `dsh-columba-route-0.2.0.tgz`
+   （或本地 `dist\dsh-columba-route-0.2.0.tgz`）
 2. 插件页 →「安装第三方插件」→「压缩包」→ 选这个文件
 3. 重启 DSH
+
+### 方式三：本地目录（改代码时用）
+
+1. 插件页 →「本地目录」→ 填本仓库路径
+2. 重启 DSH；之后改 `index.js` 要重启，改 `client.js` 刷页面即可
 
 > 安装流程内部用 DSH 自带的 pnpm，本机不需要另装 pnpm。
 > 如果提示「没有找到 pnpm」或「没有写入权限」，多半是安装源/权限问题，先看安装详情里的原因。
@@ -59,26 +64,21 @@ DSH 插件：**科伦巴商会 · 跑商面板**。
 
 ## 分享给别人
 
-插件不是「点开就能用的网页链接」，是一个可安装的包。三种来源选一种：
+插件不是「点开就能用的网页链接」，是一个可安装的包。给对方这三个里的任意一个：
 
 | 方式 | 你给对方什么 | 对方怎么装 |
 | --- | --- | --- |
-| 压缩包（最快） | `dsh-columba-route-0.1.0.tgz` 文件 | 插件页 →「安装第三方插件」→「压缩包」 |
-| GitHub 仓库 | 仓库地址 | 插件页粘贴地址 |
-| npm 包 | `dsh-columba-route` | 插件页粘贴包名 |
+| GitHub 仓库（推荐） | `https://github.com/Yoisa-Hiro/dsh-columba-route` | 插件页 →「安装第三方插件」→ 粘贴地址 |
+| Release 压缩包 | `dsh-columba-route-0.2.0.tgz` | 插件页 →「压缩包」→ 选文件 |
+| npm 包 | `dsh-columba-route` | 插件页 → 粘贴包名（尚未发布） |
 
-打压缩包（本机没有全局 pnpm，用自带的就行）：
+改完代码重新打包：
 
 ```powershell
-cd C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\columba_sidebar_plugin
 npm pack --pack-destination dist
 ```
 
-产出 `dist\dsh-columba-route-0.1.0.tgz`，发这个文件就行。
-发布 npm 或推 GitHub 需要你自己的账号凭据，插件本身不需要任何密钥。
-
 ---
-
 ## 目录结构
 
 ```
